@@ -12,9 +12,11 @@ This project builds on work by Phillip Hutchison and Kevin Byrd, ported to Pytho
 
 ## Project Status
 
-This project is no longer actively maintained. I have migrated to [TikPilot](https://github.com/maximdr86/tikpilot), which also includes features for updating MikroTik routers in bulk.
+This project is no longer actively maintained.
 
-I currently contribute to TikPilot through pull requests, though I may create a dedicated fork in the future.
+Its development and functionality have been superseded by **[Tikpilot²](https://github.com/rollopack/tikpilot2)**, a new independent project that provides centralized MikroTik device management, monitoring, automation, and bulk updates.
+
+For ongoing development and new features, please visit [Tikpilot²](https://github.com/rollopack/tikpilot2).
 
 ## Table of Contents
 
